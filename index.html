@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7ccaf5" />
+  <meta name="description" content="A stylized, unofficial 3D version of central Greensboro, NC." />
+  <title>Greensboro Quest</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2383cc68'/%3E%3Cpath d='M13 32 15 4h2l2 28z' fill='%23747c8c'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-IGFdRXu_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-OCett_Bu.css">
+</head>
+<body>
+  <canvas id="view" aria-label="3D map of central Greensboro"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <header><h1>Greensboro Quest</h1><nav id="views" aria-label="Jump to a place"></nav></header>
+  <div id="here" role="status"><b></b><span></span></div>
+  <button id="mini" aria-label="Open the full map"><canvas></canvas><em>N</em></button>
+  <dialog id="map"><header><h2>Pick a spot to go there</h2><button>Close</button></header><canvas></canvas></dialog>
+  <div id="help"></div>
+  <div id="pad" aria-hidden="true"><i></i></div>
+  <button id="jump" aria-label="Jump">Jump</button>
+  <footer>
+    <span>Unofficial fan project, not affiliated with the City of Greensboro or any university.</span>
+    <span>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) · Terrain and heights: NC CGIA, NC Flood Mapping Program, USGS, NOAA · <a href="./credits.html" target="_blank" rel="noopener">Credits</a></span>
+  </footer>
+  <div id="loading">Loading the map…</div>
+</body>
+</html>
