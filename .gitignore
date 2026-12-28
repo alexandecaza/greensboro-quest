@@ -1,0 +1,41 @@
+# This repo holds only the finished site. Source, raw map data and pictures stay out.
+/src/
+/data/
+/pipeline/
+/reference/
+/shots/
+*.map
+
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets.*
+.claude/
+
+# Tools and builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Databases, logs and backups
+*.db
+*.sqlite*
+*.log
+*.bak
+
+# Computer and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
