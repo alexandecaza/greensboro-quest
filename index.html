@@ -7,8 +7,8 @@
   <meta name="description" content="A stylized, unofficial 3D version of central Greensboro, NC." />
   <title>Greensboro Quest</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2383cc68'/%3E%3Cpath d='M13 32 15 4h2l2 28z' fill='%23747c8c'/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./assets/index-76UhqP0k.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BUGY-ly6.css">
+  <script type="module" crossorigin src="./assets/index-CCzqzsRd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-VZ0kAtq0.css">
 </head>
 <body>
   <canvas id="view" aria-label="3D map of central Greensboro"></canvas>
@@ -16,16 +16,24 @@
   <header><h1>Greensboro Quest</h1><nav id="views" aria-label="Jump to a place"></nav></header>
   <div id="here" role="status"><b></b><span></span></div>
   <div id="speed" aria-hidden="true"><b>0</b>mph</div>
+  <div id="ride"><b id="cash" aria-label="Game money"></b><div id="state" role="status"><span></span><u><i></i></u></div><div class="fix"><button></button><button title="A new car at the nearest starting place (T)">Fresh car, free</button></div></div>
   <button id="mini" aria-label="Open the full map"><canvas></canvas><em>N</em></button>
   <dialog id="map"><header><h2>Pick a spot to go there</h2><button>Close</button></header><canvas></canvas></dialog>
   <dialog id="graphics" aria-labelledby="gfx"><header><h2 id="gfx">Graphics</h2><button>Close</button></header>
     <fieldset><legend>Quality</legend>
+      <label><input type="radio" name="level" value="auto" /><span><b>Automatic</b><span id="auto"> picks for this computer</span></span></label>
       <label><input type="radio" name="level" value="low" /><span><b>Low</b> for older computers and phones</span></label>
       <label><input type="radio" name="level" value="medium" /><span><b>Medium</b> for most laptops</span></label>
       <label><input type="radio" name="level" value="high" /><span><b>High</b> for computers with a gaming graphics card</span></label>
     </fieldset>
     <label><input type="checkbox" id="blur" /><span><b>Motion blur</b> when sprinting and driving</span></label></dialog>
+  <div id="task" role="status" hidden><i aria-hidden="true">↑</i><span></span></div>
+  <div id="toast" role="status"></div>
+  <button id="read" hidden></button>
+  <aside id="phone" aria-label="Phone" hidden></aside>
+  <dialog id="story"></dialog>
   <div id="help"></div>
+  <div id="ease" role="status" hidden><span>The game is running slowly here.</span><button>Use Low graphics</button><button>Keep as is</button></div>
   <div id="pad" aria-hidden="true"><i></i></div>
   <button id="jump" aria-label="Jump">Jump</button>
   <footer>
